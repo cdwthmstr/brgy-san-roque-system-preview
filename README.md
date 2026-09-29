@@ -24,7 +24,7 @@
 
 > 📌 This is a **preview/showcase** of the project - screenshots and a feature overview only. The full source lives in a private repository, built and tested using real (and sample) barangay resident data.
 
-Most barangays still run their resident and household records on loose Excel sheets and paper folders - easy to lose, hard to search, and impossible to analyze. This system was built to replace that with a proper, auditable database: households and residents get real records, staff verify what gets submitted, and the barangay gets actual analytics instead of a guess. Built as a BSIT capstone project, designed for real handoff to Barangay San Roque, pending their approval to actually adopt it.
+Most barangays still run their resident and household records on loose Excel sheets and paper folders - easy to lose, hard to search, and impossible to analyze. This system was built to replace that with a proper, auditable database: households and residents get real records, staff verify what gets submitted, and the barangay gets actual analytics instead of a guess. Built as a BSIT capstone project, designed for real handoff to Barangay San Roque, pending their approval to actually adopt it. Responsive polish across devices still needs work, core features took priority under deadline pressure.
 
 ## Demo
 
